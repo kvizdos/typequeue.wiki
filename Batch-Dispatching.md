@@ -7,6 +7,10 @@ The BatchedDispatcher in TypeQueue allows you to group messages into batches (by
 
 (if you would like to contribute a `ContinuousBatchedDispatcher`, please open a PR! It is definitely welcome)
 
+## Good to Know
+
+`typequeue.BatchedDispatcher{}` fulfills both TypeQueueDispatcher interface AND TypeQueueBatchDispatcher. If you are writing a function that uses Batches, register it as a `TypeQueueBatchDispatcher` so you have access to `.Flush()`!
+
 ## How It Works
 
 - Batching Logic:
