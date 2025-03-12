@@ -111,7 +111,9 @@ The dispatcher **does not** automatically flush partial batches. Always call `Fl
 For more in-depth examples, refer to our test files:
 
 `TestBatchedDispatcherFlush`: Verifies that flushing sends any remaining messages when the batch is incomplete.
+
 `TestBatchedDispatcherFullBatch`: Demonstrates that dispatching exactly 10 messages immediately triggers a batch delivery.
+
 `TestBatchedDispatcherConcurrentDispatch`: Stresses the dispatcher by dispatching a large number of messages concurrently and ensuring all are delivered.
 
 These tests illustrate the concurrency management and flushing behavior behind the scenes.
