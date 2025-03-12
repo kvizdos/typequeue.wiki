@@ -6,17 +6,17 @@ production-grade dispatchers and consumers, plus fully featured mock
 implementations, you can simulate SQS behavior locally and in your CI pipelines.
 
 ## Key Features
-### Production-Ready Components:
+- **Production-Ready Components**
 Dispatch and consume messages with built-in JSON support, trace ID propagation, and concurrent processing.
 
-### Batched Dispatching:
+- **Batched Dispatching**
 Efficiently bundle messages to boost throughput and reduce network overhead.
 
-### Lambda Integration:
+- **Lambda Integration**
 Use the LambdaConsumer for serverless deployments with support for reporting batch item failures.
 
-### Testing Made Easy: Swap in MockDispatcher and MockConsumer to simulate SQS
-without connecting to AWS, cutting down on cost and complexity.
+- **Testing Made Easy**
+Swap in MockDispatcher and MockConsumer to simulate SQS without connecting to AWS, cutting down on cost and complexity.
 
 ## Quick Start
 

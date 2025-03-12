@@ -37,7 +37,7 @@ Have questions? Please open an issue and I'll try to help :)
 
 ## Testing Consumers
 
-**It is recommended to test the "Processing Function" only.** All of the consumption code has been fully unit and integration tested already.
+**It is recommended to test your provided "Processing Function" only.** All of the consumption code has been fully unit and integration tested already.
 
 However, if you are wanting to find examples, check out [the unit tests for a mock consumer](https://github.com/kvizdos/typequeue/blob/main/pkg/typequeue_mocks/tests/mock_consumer_test.go).
 
