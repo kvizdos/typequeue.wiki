@@ -26,7 +26,7 @@ Swap in MockDispatcher and MockConsumer to simulate SQS without connecting to AW
 go get github.com/kvizdos/typequeue
 ```
 
-2. Setup Your SQS Client:
+2. Setup Your Consumer & Dispatcher:
 Configure your SQS client and initialize the dispatcher and consumer as shown in the Getting Started section.
 
 3. Deploy:
