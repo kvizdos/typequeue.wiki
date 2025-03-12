@@ -94,16 +94,17 @@ Any events that have an error will go through your SQS retry system (or DLQ).
 
 Nicely, the processing functions require 0 change when you move to Lambda-land (where messages need to get *rejected* instead of *acknowledged*)
 
-## What Next
-- Read up on TESTING-- a super cool powerhouse feature of TypeQueue.
-- Read up on Consuming in Lambdas-- slightly different, yet oh so simple.
-- Read up on Batch Dispatching-- yup, this package takes care of it for you.
-
 ## References
 For additional examples, refer to the test files:
 
 - Dispatch and Consumer Tests: pkg/typequeue_mocks/test
 - Lambda Consumer Tests: pkg/typequeue_lambda/test
+
+## What Next
+- Read up on TESTING-- a super cool powerhouse feature of TypeQueue.
+- Read up on Consuming in Lambdas-- slightly different, yet oh so simple.
+- Read up on Batch Dispatching-- yup, this package takes care of it for you.
+- Check out CrossTalks-- this lets you run your program with full queue support, just without the real SQS interaction.
 
 Using these examples as a guide, you can confidently test your queue-dependent code without connecting to AWS.
 
