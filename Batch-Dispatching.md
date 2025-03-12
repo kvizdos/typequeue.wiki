@@ -9,7 +9,7 @@ The BatchedDispatcher in TypeQueue allows you to group messages into batches (by
 
 ## Good to Know
 
-`typequeue.BatchedDispatcher{}` fulfills both TypeQueueDispatcher interface AND TypeQueueBatchDispatcher. If you are writing a function that uses Batches, register it as a `TypeQueueBatchDispatcher` so you have access to `.Flush()`!
+`typequeue.BatchedDispatcher{}` fulfills both TypeQueueDispatcher interface AND TypeQueueBatchDispatcher. If you are writing a function that uses Batches, register it as a `TypeQueueBatchDispatcher` so you have access to `.Flush()`! That being said, the Mock Dispatcher fulfills both, so you can still test batched code with the mock.
 
 ## How It Works
 
