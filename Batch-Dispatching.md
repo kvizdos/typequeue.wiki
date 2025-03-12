@@ -71,6 +71,16 @@ If you are calling `.Dispatch()` within a Go Routine, it is critical you track t
 
 ```
 func main() {
+	// Create a new BatchedDispatcher.
+	dispatcher := typequeue.NewBatchedDispatcher[*TestMessage](
+		context.Background(),
+		logrus.New(), // critical: if errors are found after sending a message, they will only be LOGGED.
+		sqsClient,
+		nil, // No custom target URL resolver
+		100, // Buffer size.
+		5,   // Max concurrent network calls. Keep this relatively low if running in Lambda-land.
+	)
+
 	var wg sync.WaitGroup
 	totalMessages := 12 // Dispatch 12 messages to trigger a full batch, with 2 left over for a manual Flush.
 	ctxWithTrace := context.WithValue(context.Background(), "trace-id", "batch-trace")
